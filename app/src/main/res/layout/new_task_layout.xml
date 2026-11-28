@@ -1,0 +1,73 @@
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/task_card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="8dp"
+    app:cardElevation="4dp"
+    app:cardCornerRadius="8dp">
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/taskTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/title_hint"
+            android:textStyle="bold"
+            android:textSize="18dp"
+            android:padding="8dp"
+            android:minHeight="8dp"
+            />
+
+        <CheckBox
+            android:id="@+id/todoCheckBox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/DueDate"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:textSize="16dp"
+            android:paddingStart="16dp"
+            android:buttonTint="@android:color/holo_orange_dark"
+            tools:text="Go to the market and bring vegetables immediately today."
+            />
+        <TextView
+            android:id="@+id/DueDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/due_date_hint"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_below="@id/taskTitle"
+            android:padding="8dp"
+            android:minHeight="8dp" />
+        <!-- ImageView to display the task Location -->
+        <ImageView
+            android:id="@+id/mapThumbnail"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_below="@id/todoCheckBox"
+            android:layout_marginTop="8dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/map_placeholder"
+            android:contentDescription="Map preview"
+            android:visibility="gone"/>
+        <!-- ImageView to display the task image -->
+        <ImageView
+            android:id="@+id/taskImage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/mapThumbnail"
+            android:layout_marginTop="8dp"
+            android:layout_alignParentEnd="true"
+            android:visibility="gone" />
+
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>
