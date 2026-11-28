@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Do It</string>
+    <string name="save">Save</string>
+    <string name="new_task">New Task</string>
+    <string name="tasks">Tasks</string>
+    <string name="fab_description">Add new task</string> <!-- Descripción para el FloatingActionButton -->
+    <string name="title_hint">Título de la tarea</string>
+    <string name="description_hint">Descripción de la tarea</string>
+    <string name="due_date_hint">Fecha de vencimiento</string>
+    <string name="priority_title">Prioridad de la tarea</string>
+    <string name="priority_high">Alta</string>
+    <string name="priority_medium">Media</string>
+    <string name="priority_low">Baja</string>
+    <string name="save_button">Guardar</string>
+    <string name="cancel_button">Cancelar</string>
+    <string name="select_image">seleccionar imagen</string>
+    <string name="menu_alta">Prioridad Alta</string>
+    <string name="menu_media">Prioridad Media</string>
+    <string name="menu_baja">Prioridad baja</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="select_location_button">Adjuntar una Ubicación</string>
+    <string name="select_image_button">Seleccionar imagen</string>
+    <string name="delete_image_selection">Eliminar Selección</string>
+</resources>
